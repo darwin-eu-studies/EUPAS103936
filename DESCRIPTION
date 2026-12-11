@@ -1,0 +1,30 @@
+Package: P1C3001AsthmaBackgroundRates
+Type: Package
+Title: Background rates of serious adverse events to contextualise safety assessments in clinical trials and non-interventional studies
+  in adolescent and adult patients with severe asthma
+Version: 1.0.8
+Authors@R:
+Description: This package creates the study cohort with severe asthma patients and outcome cohorts. 
+    Kaplan-Meier and Aalen-Johansson estimates and plots are produced. Incidence rates of first and second year after study entry are estimated.   
+License: Apache License (>= 2)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.2.3
+Depends:
+    R (>= 3.6.1)
+Imports:
+    CDMConnector,
+    DBI,
+    DrugExposureDiagnostics,
+    PatientProfiles,
+    dplyr,
+    dbplyr,
+    glue,
+    tidyr,
+    zip
+Suggests: 
+    testthat,
+    rmarkdown,
+    checkmate,
+    SqlRender,
+    RSQLite
